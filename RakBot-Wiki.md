@@ -1,4 +1,7 @@
 # onApplyAnimation
+_Описание:_ Cобытие, вызываемое при установке игроку анимации сервером
+
+_Сигнатура:_ `onApplyAnimation(playerId, animId)`
 # onAttachObjectToPlayer
 # onChatMessage
 # onConnect
